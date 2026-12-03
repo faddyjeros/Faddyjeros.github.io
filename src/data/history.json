@@ -1038,5 +1038,10 @@
     "date": "2026-12-02",
     "market_value_eur": 184026.58,
     "net_worth_eur": 180413.32
+  },
+  {
+    "date": "2026-12-03",
+    "market_value_eur": 184538.86,
+    "net_worth_eur": 180925.6
   }
 ]
