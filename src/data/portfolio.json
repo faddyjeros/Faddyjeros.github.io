@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T03:25:33+00:00",
+  "last_updated": "2026-12-07T03:45:10+00:00",
   "base_currency": "EUR",
   "positions": [
     {
@@ -10,9 +10,9 @@
       "price": 25.2,
       "bep": 80.0,
       "value_native": 1209.6,
-      "value_eur": 1118.64,
-      "cost_eur": 3551.23,
-      "gain_eur": -2432.59,
+      "value_eur": 1117.43,
+      "cost_eur": 3547.39,
+      "gain_eur": -2429.96,
       "gain_pct": -68.5,
       "bought": "2021-01-29",
       "allocation_pct": 0.61
@@ -79,13 +79,13 @@
     }
   ],
   "summary": {
-    "market_value_eur": 182740.31,
-    "total_cost_eur": 142768.56,
-    "total_gain_eur": 39971.74,
+    "market_value_eur": 182739.1,
+    "total_cost_eur": 142764.72,
+    "total_gain_eur": 39974.37,
     "total_gain_pct": 28.0,
     "loan_remaining_eur": 3212.87,
     "loan_as_of": "2026-12-04",
-    "net_worth_eur": 179527.44,
+    "net_worth_eur": 179526.23,
     "realized_gain_eur": 7509.16
   },
   "realized": {
@@ -199,13 +199,13 @@
       "current_price": 25.2,
       "bep": 80.0,
       "fx_at_buy": 0.8838,
-      "fx_today": 0.9248,
-      "fx_change_pct": 4.64,
-      "value_today_eur": 1118.64,
+      "fx_today": 0.9238,
+      "fx_change_pct": 4.53,
+      "value_today_eur": 1117.43,
       "cost_eur_at_buy": 3393.79,
-      "total_gain_eur": -2275.15,
+      "total_gain_eur": -2276.36,
       "asset_gain_eur": -2324.75,
-      "fx_gain_eur": 49.59,
+      "fx_gain_eur": 48.38,
       "benchmark_note": "Direct USD holding \u2014 FX computed against EUR/USD"
     },
     {
@@ -222,8 +222,8 @@
       "bench_today": 16401.07,
       "bench_return_pct": 106.47,
       "fx_at_buy": 1.009,
-      "fx_today": 0.9248,
-      "fx_change_pct": -8.34,
+      "fx_today": 0.9238,
+      "fx_change_pct": -8.44,
       "value_today_eur": 35049.12,
       "cost_eur_at_buy": 22636.32,
       "total_gain_eur": 12412.8,
@@ -245,13 +245,13 @@
       "bench_today": 198.25,
       "bench_return_pct": 25.49,
       "fx_at_buy": 0.9511,
-      "fx_today": 0.9248,
-      "fx_change_pct": -2.77,
+      "fx_today": 0.9238,
+      "fx_change_pct": -2.87,
       "value_today_eur": 118786.77,
       "cost_eur_at_buy": 97218.03,
       "total_gain_eur": 21568.74,
-      "asset_gain_eur": 24779.62,
-      "fx_gain_eur": -3210.88,
+      "asset_gain_eur": 24779.63,
+      "fx_gain_eur": -3210.89,
       "benchmark_note": "Decomposition uses MSCI World (URTH proxy) as USD benchmark."
     },
     {
@@ -268,8 +268,8 @@
       "bench_today": 198.25,
       "bench_return_pct": 45.4,
       "fx_at_buy": 0.9255,
-      "fx_today": 0.9248,
-      "fx_change_pct": -0.08,
+      "fx_today": 0.9238,
+      "fx_change_pct": -0.18,
       "value_today_eur": 26748.58,
       "cost_eur_at_buy": 18406.82,
       "total_gain_eur": 8341.76,
